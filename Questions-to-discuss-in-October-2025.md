@@ -48,3 +48,8 @@ What transitions should we expect from a heuristic model: $seeds_{t} \sim seeds_
 
 * Generative model is that every year you get so much (latent) energy and your observed seeds somewhat represent what energy you got. Or you build in the reality that you could devote it to seeds or something else. 
 * You would have a mu_{non-masting}, and mu_{masting} -- mu_masting would depend on the resource level, but even with tree rings, you don't know the upper bound of resource -- you just have the growth and reproduction output
+* We didn't have time to show Mike our heuristic model (because it did not seem that useful really)
+
+Combining the models ...
+* Are there cases you can look for that suggest a trade-off? If you grow less every time you mast, then it suggests you do allocate to reproduction at the expense of the growth (trade-off). If you mast and grow a lot, seems like maybe you're not resource-constrained. Mike says if you do the joint model for the two different resource worlds, you end up in a state where you cannot tell them apart.  
+* We think you can come up with an upper bound from some model of total photosynthesis (but Mike thinks maybe you don't have the right data to answer the question -- go get different data)
