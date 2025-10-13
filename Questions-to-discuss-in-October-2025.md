@@ -39,3 +39,6 @@ Step 2 (if trees are heterogeneous: each tree doing something different, not jus
 * Check for consistency in tree sampling every year. 
 
 Side note: We don't really expect poorer predictions, unless the HMM becomes less adequate in later years (e.g., the gap between masting and non-masting states becomes smaller). 
+
+## HMM for seed masting
+What transitions should we expect from a heuristic model: $seeds_{t} \sim seeds_{t-1}$
