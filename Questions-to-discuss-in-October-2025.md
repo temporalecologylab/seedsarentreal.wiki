@@ -15,3 +15,6 @@ Plotting
 * Try plotting just residual (flag in Mike's code) to see how well the model is doing. 
 * Years that are high masting that we do not recover (step 1: make sure they are not inside the full posterior of this heavy tailed model): Try plotting just (only) the high masting year we use. (Don't look at marginal tail quantile plot, they miss correlations between years - though nothing can fix that, and -- fixable -- they focus on 90% and miss the heavy tail...). Use the MCMC error plot with a line for the data. 
 * Years that are high masting that we do not recover (step 2: check that they are not weird climate years): Mike is more worried about these 'missed' years (high masting we got wrong) because of the climate in the model, because climate has a lot of weird stuff going on. So, if we can check years we're missing on masting we may see some weird climate covariates we could check on (including climate interactions). 
+
+## Horrible prediction mistake to avoid!
+* We did avoid this, but for posterity: When you make predictions of the states, be sure to use the joint probability -- not taking individual predictions and averaging them. 
