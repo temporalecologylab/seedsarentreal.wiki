@@ -10,3 +10,8 @@ We discussed adding the frost to intensity while we added summer temperature to 
 * Checked in that frost is always a negative beta (can sell as custom physiological model: negative binomial with proportional reduction due to frost, versus negative binomial regression) 
 * Why did we need constraints with 3 covariates? We likely had highly correlated covariates, so it was degenerate without constraint. 
 * Setting a baseline with constraints can be tricky because you end up with unequal variation below and above the constraints (say you set the baseline just a little above the constrain: then you have just a little leverage mathematically below the baseline, and infinite above), in which case it can be better to set the constraints by finding places where you have zero change -- so, likely no frost, this type of summer heat etc. (and set each baseline differently covariate using your domaine expertise).  
+
+Plotting
+* Try plotting just residual (flag in Mike's code) to see how well the model is doing. 
+* Years that are high masting that we do not recover (step 1: make sure they are not inside the full posterior): Try plotting just (only) the high masting year we use. (Don't look at marginal tail quantile plot, they miss correlations and they focus on 90% and miss the heavy tail...). Use the MCMC error plot with a line for the data. 
+* Years that are high masting that we do not recover (step 2: check that they are not weird climate years): Mike is more worried about these 'missed' years (high masting we got wrong) because of the climate in the model, because climate has a lot of weird stuff going on. So, if we can check years we're missing on masting we may see some weird climate covariates we could check on (including climate interactions). 
