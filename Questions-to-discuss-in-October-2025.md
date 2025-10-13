@@ -36,3 +36,5 @@ Step 2 (if trees are heterogeneous: each tree doing something different, not jus
 * It will be difficult to numerically quantify what drives the lower synchrony in recent years ... but you should be able to visualize if there is multi-modality and if there is, what is up with the multi-modality?
 * You hope maybe you see some trees in a special place doing something weird. Check what new stands show up over time. 
 * Organize trees by stand and organize stands by MAT or such?
+
+Side note: We don't really expect poorer predictions, unless the HMM becomes less adequate in later years (e.g., the gap between masting and non-masting states becomes smaller). 
