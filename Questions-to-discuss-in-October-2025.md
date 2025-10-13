@@ -1,10 +1,11 @@
-## With Mike
+# With Mike
 
-_Notes before the meeting of what to discuss_
+## Notes before the meeting of what to discuss
 * HMM for seeds plus GP of tree rings, mais non? Pourquoi pas? Do we need a resource link (latent variable related to tree ring growth and/or growth since last transition for that tree)?
 * HMM for seed masting: What transitions should we expect from a heuristic model: $seeds_{t} \sim seeds_{t-1}$
 * How can we figure out what drives recent declines in synchrony (lack of zeros)?
 
+## During the meeting 
 We discussed adding the frost to intensity while we added summer temperature to the transition matrix
 * Checked in that frost is always a negative beta (can sell as custom physiological model: negative binomial with proportional reduction due to frost, versus negative binomial regression) 
 * Why did we need constraints with 3 covariates? We likely had highly correlated covariates, so it was degenerate without constraint. 
