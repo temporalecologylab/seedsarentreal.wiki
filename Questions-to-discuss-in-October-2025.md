@@ -58,3 +58,5 @@ What transitions should we expect from a heuristic model: $seeds_{t} \sim seeds_
 * You basically need a new state for pre-seed masting (flower masting): so now (1) non-masting, (2) flower-masting, (3) seed masting. 
 * You can add this, but if you don't have new measures (within each year) it's not that help.
 * Then you are basically marginalizing out the flower masting into a two-state model -- that's what we have! We just need to re-interpret our model. **Good point to add to the paper:** we need to get this data to go to a three-state model (the crop people know this). 
+* We maybe should write out the full model of 3 states and see if one version of how to define each state (e.g., Lizzie defines masting as flowers at end of year 1) is better? 
+* Maybe we should add frosting as affecting staying in non-masting?
