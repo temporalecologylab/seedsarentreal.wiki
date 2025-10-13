@@ -23,6 +23,11 @@ Plotting
 ## Recent declines in synchrony -- can we diagnose the drivers?
 
 Visualization -- looking at our current across all trees synchrony plot:
+Step 1: Is it the trees doing different things or poor predictions for each tree
 * For asynchrony, you cannot tell if it's due to poor predictions for each tree, or tree to tree variability (you could look for this by doing the same plot for each tree) ... 
 * Could maybe try to do this together by using jitter to show all the trees in one year. But Mike thinks doing two plots would be best, and group by geographic region or places where the climate is most similar. 
 * Maybe start with stand-level plots of the synchrony and order by MAT?
+
+Step 2 (if trees are heterogeneous: each tree doing something different, not just poor predictions)
+* Look at the transition matrix for every tree in every year 'and slice and dice that' such as ... 
+* Histogram of posterior means/medians/tail quantiles. 
