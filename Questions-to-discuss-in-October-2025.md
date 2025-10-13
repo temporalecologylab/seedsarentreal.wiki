@@ -53,3 +53,8 @@ What transitions should we expect from a heuristic model: $seeds_{t} \sim seeds_
 Combining the models ...
 * Are there cases you can look for that suggest a trade-off? If you grow less every time you mast, then it suggests you do allocate to reproduction at the expense of the growth (trade-off). If you mast and grow a lot, seems like maybe you're not resource-constrained. Mike says if you do the joint model for the two different resource worlds, you end up in a state where you cannot tell them apart.  
 * We think you can come up with an upper bound from some model of total photosynthesis (but Mike thinks maybe you don't have the right data to answer the question -- go get different data)
+
+What about frost events causing no fruit investment?
+* You basically need a new state for pre-seed masting (flower masting): so now (1) non-masting, (2) flower-masting, (3) seed masting. 
+* You can add this, but if you don't have new measures (within each year) it's not that help.
+* Then you are basically marginalizing out the flower masting into a two-state model -- that's what we have! We just need to re-interpret our model. **Good point to add to the paper:** we need to get this data to go to a three-state model (the crop people know this). 
