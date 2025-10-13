@@ -38,7 +38,13 @@ Step 2 (if trees are heterogeneous: each tree doing something different, not jus
 * Organize trees by stand and organize stands by MAT or such?
 * Check for consistency in tree sampling every year. 
 
+If you really want to get fancy: Take all your samples in the interesting years and for each tree get the the state trajectory and overlay all of them in a interactive visualization that lets you turn on and off trees. But could be a pain.  
+
 Side note: We don't really expect poorer predictions, unless the HMM becomes less adequate in later years (e.g., the gap between masting and non-masting states becomes smaller). 
 
-## HMM for seed masting
-What transitions should we expect from a heuristic model: $seeds_{t} \sim seeds_{t-1}$
+## HMM for seed masting -- heuristic model
+What transitions should we expect from a heuristic model: $seeds_{t} \sim seeds_{t-1}$?
+* This heuristic model assumes that every year seeds put out the same number of model depending on resources -- this is a very resource constraint model -- you're not in the same space with an HMM 
+
+* Generative model is that every year you get so much (latent) energy and your observed seeds somewhat represent what energy you got. Or you build in the reality that you could devote it to seeds or something else. 
+* You would have a mu_{non-masting}, and mu_{masting} -- mu_masting would depend on the resource level, but even with tree rings, you don't know the upper bound of resource -- you just have the growth and reproduction output
