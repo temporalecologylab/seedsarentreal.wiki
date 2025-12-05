@@ -1,4 +1,4 @@
-From: _Widespread breakdown in masting in European beech due to rising summer temperatures_ ([here](https://doi.org/10.1111/gcb.17307))
+### _Widespread breakdown in masting in European beech due to rising summer temperatures_ ([here](https://doi.org/10.1111/gcb.17307))
 
 #### Climatic drivers:
 
